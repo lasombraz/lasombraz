@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" role="img" aria-labelledby="t">
+<title id="t">Doğukan. Morte Ascendō. Web3 researcher and node runner. A goose holding a sword at the center of a network.</title>
+<style>
+.s{font-family:"Segoe UI",-apple-system,"Helvetica Neue",Arial,sans-serif}
+.n{fill:#9b6bff;animation:p 3.6s ease-in-out infinite}
+.g{animation:f 5s ease-in-out infinite}
+@keyframes p{50%{fill:#e3d4ff}}
+@keyframes f{50%{transform:translateY(-6px)}}
+@media (prefers-reduced-motion:reduce){.n,.g{animation:none}}
+</style>
+<rect width="1200" height="360" rx="20" fill="#1b0f33"/>
+<g stroke="#5a3b99" stroke-width="2" fill="none"><path d="M690 80L790 40M690 80L905 185"/><path d="M790 40L1010 48M790 40L905 185"/><path d="M1010 48L1120 110M1010 48L905 185"/><path d="M1120 110L1140 230M1120 110L905 185"/><path d="M1140 230L1060 316M1140 230L905 185"/><path d="M1060 316L760 318M1060 316L905 185"/><path d="M760 318L672 220M760 318L905 185"/><path d="M672 220L690 80M672 220L905 185"/></g><circle cx="690" cy="80" r="10" class="n" style="animation-delay:-0s"/><circle cx="790" cy="40" r="7" class="n" style="animation-delay:-0.45s"/><circle cx="1010" cy="48" r="10" class="n" style="animation-delay:-0.9s"/><circle cx="1120" cy="110" r="7" class="n" style="animation-delay:-1.35s"/><circle cx="1140" cy="230" r="10" class="n" style="animation-delay:-1.8s"/><circle cx="1060" cy="316" r="7" class="n" style="animation-delay:-2.25s"/><circle cx="760" cy="318" r="10" class="n" style="animation-delay:-2.7s"/><circle cx="672" cy="220" r="7" class="n" style="animation-delay:-3.15s"/><circle r="4" fill="#ffd166"><animateMotion dur="3s" repeatCount="indefinite" path="M690 80L905 185"/></circle><circle r="4" fill="#ffd166"><animateMotion dur="3.6s" repeatCount="indefinite" path="M1010 48L905 185"/></circle><circle r="4" fill="#ffd166"><animateMotion dur="4.2s" repeatCount="indefinite" path="M1140 230L905 185"/></circle><circle r="4" fill="#ffd166"><animateMotion dur="4.8s" repeatCount="indefinite" path="M760 318L905 185"/></circle>
+<circle cx="905" cy="185" r="122" fill="#2c1857" stroke="#9b6bff" stroke-width="3"/>
+<g class="g">
+<g transform="rotate(28 965 190)"><path d="M959 92L965 76L971 92V206H959Z" fill="#e8ecf5"/><path d="M965 76L971 92V206H965Z" fill="#b4bdd3"/><rect x="943" y="204" width="44" height="9" rx="4" fill="#ffd166"/><rect x="960" y="213" width="10" height="26" rx="3" fill="#8a5a2b"/><circle cx="965" cy="243" r="7" fill="#ffd166"/></g>
+<path d="M882 262v22h-14M912 262v22h-14" fill="none" stroke="#ff9f1c" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M828 210C846 204 858 196 874 194C884 188 884 172 880 150C874 116 916 104 926 132C934 156 926 172 938 194C954 226 934 266 896 266C862 266 842 240 828 210Z" fill="#fff"/>
+<path d="M924 124L956 137L926 146Z" fill="#ff9f1c"/>
+<circle cx="909" cy="130" r="5" fill="#1b0f33"/><path d="M899 119L916 124" stroke="#1b0f33" stroke-width="4" stroke-linecap="round"/>
+<path d="M866 212C884 204 916 208 946 220C930 244 886 246 866 212Z" fill="#d9d2ea"/>
+</g>
+<text x="64" y="166" class="s" font-size="100" font-weight="800" fill="#fff" letter-spacing="-3">Doğukan</text>
+<text x="68" y="222" font-family="Georgia,'Times New Roman',serif" font-style="italic" font-size="40" fill="#ffd166">Morte Ascendō</text>
+<text x="68" y="276" class="s" font-size="28" fill="#d5c6f5">Web3 researcher and node runner</text>
+</svg>
