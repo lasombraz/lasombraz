@@ -8,11 +8,12 @@
 
 ### Hey, I'm Doğukan 🪿
 
-I follow new Web3 networks, try out their testnets and run nodes.
+I follow new Web3 networks, try out their testnets and run nodes. I also add Turkish to open source apps.
 
 ### Open source
 
-- **[MaDeLint](https://github.com/MisakaSFO/MaDeLint/pull/1)**: opened a pull request adding Turkish. The app scans your local AI chats and scores how much you swear at your assistants.
+- **[MaDeLint](https://github.com/MisakaSFO/MaDeLint/pull/1)**: added Turkish, now merged. The app scans your local AI chats and scores how much you swear at your assistants.
+- **[Humanoit](https://github.com/azakhary/humanoit/pull/156)**: opened a pull request adding Turkish, with about 6,000 translated phrases. It is a 3D character editor that runs in the browser.
 
 ### Contracts and experiments
 
