@@ -17,7 +17,7 @@ I follow new Web3 networks, try out their testnets and run nodes. I also add Tur
 <a href="https://github.com/lasombraz/pixel-brawl"><img src="https://raw.githubusercontent.com/lasombraz/pixel-brawl/main/docs/banner.png" width="100%" alt="Pixel Brawl: six pixel-art fighters in a night forest"></a>
 
 - **[MaDeLint](https://github.com/MisakaSFO/MaDeLint/pull/1)**: added Turkish, now merged. The app scans your local AI chats and scores how much you swear at your assistants.
-- **[Humanoit](https://github.com/azakhary/humanoit/pull/156)**: opened a pull request adding Turkish, with about 6,000 translated phrases. It is a 3D character editor that runs in the browser.
+- **[Humanoit](https://github.com/azakhary/humanoit/pull/156)**: added Turkish, about 6,000 phrases, now merged. It is a 3D character editor that runs in the browser.
 
 ### Contracts and experiments
 
