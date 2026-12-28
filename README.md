@@ -32,14 +32,3 @@ npx skills add lasombraz/pixel-brawl
 
 - **[MaDeLint](https://github.com/MisakaSFO/MaDeLint/pull/1)**: added Turkish, now merged. The app scans your local AI chats and scores how much you swear at your assistants.
 - **[Humanoit](https://github.com/azakhary/humanoit/pull/156)**: added Turkish, about 6,000 phrases, now merged. It is a 3D character editor that runs in the browser.
-
-### Contracts and experiments
-
-- **[swisstronik-deploy-private-nft](https://github.com/lasombraz/swisstronik-deploy-private-nft)**: a private NFT contract with scripts to deploy, mint and burn. TypeScript, Hardhat.
-- **[erc-20](https://github.com/lasombraz/erc-20)**: a token contract with scripts to deploy, mint and transfer. JavaScript, Hardhat.
-
-### Node and testnet shelf
-
-Setup guides and tools I keep forked:
-
-[Elixir](https://github.com/lasombraz/Elixir-Validator-Node) · [Dria](https://github.com/lasombraz/dkn-compute-node) · [Initia](https://github.com/lasombraz/Initia-Node) · [Airchains](https://github.com/lasombraz/Airchains) · [Rivalz](https://github.com/lasombraz/Rivalz) · [Sonaric](https://github.com/lasombraz/Sonaric) · [Pryzm](https://github.com/lasombraz/Pryzm) · [Kenshi](https://github.com/lasombraz/Kenshi) · [BEVM](https://github.com/lasombraz/BEVM) · [Voi](https://github.com/lasombraz/Voi) · [Engram](https://github.com/lasombraz/Enegram)
