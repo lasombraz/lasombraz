@@ -8,13 +8,27 @@
 
 ### Hey, I'm Doğukan 🪿
 
-I follow new Web3 networks, try out their testnets and run nodes. I also add Turkish to open source apps.
+I make open source skills for AI agents and add Turkish to apps I like. I also follow new Web3 networks, try out their testnets and run nodes.
 
-### Open source
+### Agent skills I made
 
-- **[Pixel Brawl](https://github.com/lasombraz/pixel-brawl)**: my own agent skill for pixel-art game characters. Describe a fighter and get ten moves, swappable weapons, and files for Godot and Phaser.
+**[Token Detective](https://github.com/lasombraz/token-detective)** finds out where your Claude Code tokens went, names the avoidable part and writes a case file you can share. In English, Turkish and Chinese.
+
+<a href="https://github.com/lasombraz/token-detective"><img src="https://raw.githubusercontent.com/lasombraz/token-detective/main/assets/cover.jpg" width="100%" alt="Token Detective cover: a detective follows a trail of tokens"></a>
+
+```
+npx skills add lasombraz/token-detective
+```
+
+**[Pixel Brawl](https://github.com/lasombraz/pixel-brawl)** makes pixel-art game characters. Describe a fighter and get ten moves, swappable weapons, and files for Godot and Phaser.
 
 <a href="https://github.com/lasombraz/pixel-brawl"><img src="https://raw.githubusercontent.com/lasombraz/pixel-brawl/main/docs/banner.png" width="100%" alt="Pixel Brawl: six pixel-art fighters in a night forest"></a>
+
+```
+npx skills add lasombraz/pixel-brawl
+```
+
+### Turkish translations
 
 - **[MaDeLint](https://github.com/MisakaSFO/MaDeLint/pull/1)**: added Turkish, now merged. The app scans your local AI chats and scores how much you swear at your assistants.
 - **[Humanoit](https://github.com/azakhary/humanoit/pull/156)**: added Turkish, about 6,000 phrases, now merged. It is a 3D character editor that runs in the browser.
